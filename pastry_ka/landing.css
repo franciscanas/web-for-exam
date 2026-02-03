@@ -1,0 +1,130 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f5eb;
+    color: #333;
+    line-height: 1.6;
+}
+
+.landing-section {
+    background: url('img/backg.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    padding: 0 20px;
+}
+
+.landing-content {
+    max-width: 800px;
+    z-index: 1;
+}
+
+.landing-section h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.landing-section p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cta-btn {
+    text-decoration: none;
+    background-color: #ff8a5c;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.cta-btn:hover {
+    background-color: #f76c3e;
+}
+
+/* Carousel Section */
+.pastry-carousel {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.pastry-carousel h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.carousel-inner img {
+    max-height: 400px;  /* Adjust image height */
+    max-width: 600px;   /* Adjust image width */
+    margin: 0 auto;     /* Center the images */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 5%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    filter: invert(100%);
+}
+
+/* Call to Action Section */
+.cta-section {
+    background-color: #f7d1a2;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.cta-section p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Footer Section */
+.landing-footer {
+    background-color: #f7d1a2;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.landing-footer p {
+    color: #333;
+    font-size: 1rem;
+}
